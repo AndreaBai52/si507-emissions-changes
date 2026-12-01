@@ -16,4 +16,5 @@
   2011–2023, so I changed my project range to 2011–2023.
 - I renamed my folder from `data source` to `data` so the script's default
   path works.
+
 -I use a 3-year rolling baseline because it reflects a facility's recent behavior. Older years may reflect equipment, ownership, or production levels that no longer apply. A shorter window also lets detection start in 2014 and excludes fewer facilities with missing years. The trade-off is that a 3-year average is more sensitive to a single unusual year than a 5-year average.
