@@ -9,6 +9,7 @@ and one column per reporting year (2011-2023) named like
 "2023 Total reported direct emissions". Units are metric tons CO2e (AR4 GWPs).
 A blank cell means the facility did not report that year; it is NOT zero.
 """
+
 import re
 import sys
 
@@ -51,7 +52,7 @@ def load_emissions(path):
 
 
 def main():
-    path = sys.argv[1] if len(sys.argv) > 1 else "data/ghgp_data_by_year_2023.xlsx"
+    path = sys.argv[1] if len(sys.argv) > 1 else "data/raw/ghgp_data_by_year_2023.xlsx"
     facilities, emissions = load_emissions(path)
     years = sorted(emissions["year"].unique())
     per_facility = emissions.groupby("facility_id").size()
